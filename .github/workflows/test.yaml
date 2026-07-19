@@ -11,7 +11,7 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v6
     - name: Install Go
-      uses: actions/setup-go@v6
+      uses: actions/setup-go@v7
       with:
         go-version-file: go.mod
     - name: Test
@@ -26,7 +26,7 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v6
     - name: Install Go
-      uses: actions/setup-go@v6
+      uses: actions/setup-go@v7
       with:
         go-version-file: go.mod
     - name: Test with coverage
@@ -49,7 +49,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - name: Install Go
-      uses: actions/setup-go@v6
+      uses: actions/setup-go@v7
       with:
         go-version-file: go.mod
     - name: golangci-lint
@@ -64,7 +64,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - name: Install Go
-      uses: actions/setup-go@v6
+      uses: actions/setup-go@v7
       with:
         go-version-file: go.mod
     - name: Check that 'make generate' has being call
